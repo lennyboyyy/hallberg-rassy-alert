@@ -1,32 +1,4 @@
 {
-  "scanboat_17478486": {
-    "first_seen": "2026-09-22T18:33:18.852175",
-    "title": "Hallberg-Rassy 41 Ketch",
-    "url": "https://www.scanboat.com/en/boat-market/boats/sailingboat-hallberg-rassy-41-ketch-17478486",
-    "price_eur": 87165.0,
-    "source": "scanboat"
-  },
-  "scanboat_17447181": {
-    "first_seen": "2026-09-22T18:33:18.852175",
-    "title": "Hallberg Rassy 46 - Solgt / Sold / Verkauft",
-    "url": "https://www.scanboat.com/en/boat-market/boats/sailingboat-hallberg-rassy-46---solgt--sold--verkauft-17447181",
-    "price_eur": null,
-    "source": "scanboat"
-  },
-  "scanboat_17401018": {
-    "first_seen": "2026-09-22T18:33:18.852175",
-    "title": "Hallberg Rassy 42 F Mkii / Sold / Verkauft / Solgt",
-    "url": "https://www.scanboat.com/en/boat-market/boats/sailingboat-hallberg-rassy-42-f-mkii--sold--verkauft--solgt-17401018",
-    "price_eur": null,
-    "source": "scanboat"
-  },
-  "sailboatlistings_107718": {
-    "first_seen": "2026-09-22T18:33:18.852175",
-    "title": "Hallberg-Rassy HR41",
-    "url": "https://www.sailboatlistings.com/view/107718",
-    "price_eur": 82800.0,
-    "source": "sailboatlistings"
-  },
   "scanboat_17524310": {
     "first_seen": "2026-09-23T01:48:18.114052",
     "title": "Hallberg Rassy 312 Mk I (1985)",
@@ -334,5 +306,26 @@
     "url": "https://www.boat24.com/en/sailingboats/hallberg-rassy/hallberg-rassy-49/detail/655796/",
     "price_eur": null,
     "source": "boat24"
+  },
+  "scanboat_17447181": {
+    "first_seen": "2026-12-21T18:48:04.245738",
+    "title": "Hallberg Rassy 46 - Solgt / Sold / Verkauft",
+    "url": "https://www.scanboat.com/en/boat-market/boats/sailingboat-hallberg-rassy-46---solgt--sold--verkauft-17447181",
+    "price_eur": null,
+    "source": "scanboat"
+  },
+  "scanboat_17401018": {
+    "first_seen": "2026-12-21T18:48:04.245738",
+    "title": "Hallberg Rassy 42 F Mkii / Sold / Verkauft / Solgt",
+    "url": "https://www.scanboat.com/en/boat-market/boats/sailingboat-hallberg-rassy-42-f-mkii--sold--verkauft--solgt-17401018",
+    "price_eur": null,
+    "source": "scanboat"
+  },
+  "sailboatlistings_107718": {
+    "first_seen": "2026-12-21T18:48:04.245738",
+    "title": "Hallberg-Rassy HR41",
+    "url": "https://www.sailboatlistings.com/view/107718",
+    "price_eur": 73600.0,
+    "source": "sailboatlistings"
   }
 }
